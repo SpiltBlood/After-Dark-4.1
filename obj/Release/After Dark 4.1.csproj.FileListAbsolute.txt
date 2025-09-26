@@ -1,0 +1,18 @@
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\After Dark 4.1.exe.config
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\After Dark 4.1.exe
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\After Dark 4.1.pdb
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\Microsoft.Win32.Registry.dll
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\System.Security.AccessControl.dll
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\System.Security.Principal.Windows.dll
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\Microsoft.Win32.Registry.xml
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\System.Security.AccessControl.xml
+C:\Users\master\source\repos\After Dark 4.1\bin\Release\System.Security.Principal.Windows.xml
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.csproj.AssemblyReference.cache
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\AfterDarkModuleSelector.MainForm.resources
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After_Dark_4._1.Properties.Resources.resources
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.csproj.GenerateResource.cache
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.csproj.CoreCompileInputs.cache
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Da.364538EA.Up2Date
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.exe
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.pdb
+C:\Users\master\source\repos\After Dark 4.1\obj\Release\After Dark 4.1.exe.config
